@@ -10,7 +10,7 @@
   --moss:#5C6B5E;
   --resin:#C98A3A;         /* hars, decoratief */
   --resin-ink:#8A570F;     /* hars, voor tekst op licht */
-  --atempo:#082C54; --atempo-2:#04717C;
+  --luritma:#082C54; --luritma-2:#04717C;
   --restavia:#DCE8EA; --restavia-ink:#24465A;
   --radius:22px;
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
@@ -108,11 +108,11 @@ a{color:inherit}
 .phone img{width:100%;height:auto;border-radius:30px;border:7px solid #0E1512;box-shadow:0 30px 60px -25px rgba(0,0,0,.55);background:#fff}
 .feat:hover .phone{transform:translateY(-8px)}
 
-.atempo{background:radial-gradient(120% 90% at 100% 0%,#0B4B6E 0%,var(--atempo) 55%);color:#EAF3F6}
-.atempo .tag{background:rgba(255,255,255,.12);color:#DDF0F3}
-.atempo .tag.status{background:#F3D9A6;color:#4A3205}
-.atempo .slogan{color:#9FD9DF}
-.atempo .cta{background:#EAF3F6;color:var(--atempo)}
+.luritma{background:radial-gradient(120% 90% at 100% 0%,#0B4B6E 0%,var(--luritma) 55%);color:#EAF3F6}
+.luritma .tag{background:rgba(255,255,255,.12);color:#DDF0F3}
+.luritma .tag.status{background:#F3D9A6;color:#4A3205}
+.luritma .slogan{color:#9FD9DF}
+.luritma .cta{background:#EAF3F6;color:var(--luritma)}
 
 .restavia{background:linear-gradient(170deg,#EEF4F2 0%,var(--restavia) 60%,#CFDDDC 100%);color:var(--restavia-ink)}
 .restavia .tag{background:rgba(36,70,90,.09);color:var(--restavia-ink)}

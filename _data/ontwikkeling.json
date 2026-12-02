@@ -33,8 +33,8 @@
     }
   ],
   "apps": {
-    "atempo": {
-      "naam": "Atempo",
+    "luritma": {
+      "naam": "Luritma",
       "slogan": "Move. Recover. Grow."
     },
     "restavia": {
@@ -44,8 +44,8 @@
   },
   "planning": [
     {
-      "id": "atempo-fase-1",
-      "app": "atempo",
+      "id": "luritma-fase-1",
+      "app": "luritma",
       "volgorde": 1,
       "titel": "Hardlopen perfectioneren",
       "fase": "ontwikkeling",
@@ -72,8 +72,8 @@
       "fase_emoji": "🔧"
     },
     {
-      "id": "atempo-fase-2",
-      "app": "atempo",
+      "id": "luritma-fase-2",
+      "app": "luritma",
       "volgorde": 2,
       "titel": "Krachttraining en oefeningen",
       "fase": "gepland",
@@ -98,13 +98,13 @@
       "fase_emoji": "📋"
     },
     {
-      "id": "atempo-fase-3",
-      "app": "atempo",
+      "id": "luritma-fase-3",
+      "app": "luritma",
       "volgorde": 3,
       "titel": "Krachtlog en vooruitgang",
       "fase": "gepland",
       "kop": "Inzicht in vooruitgang",
-      "tekst": "Een belangrijk onderdeel van Atempo is het inzichtelijk maken van persoonlijke ontwikkeling.\n\nMet een krachtlogboek, voortgangsgrafieken en persoonlijke doelen willen we gebruikers steeds beter laten zien welke vooruitgang zij boeken.\n\nZo brengt Atempo beweging, kracht en herstel samen in één persoonlijke trainingsomgeving.",
+      "tekst": "Een belangrijk onderdeel van Luritma is het inzichtelijk maken van persoonlijke ontwikkeling.\n\nMet een krachtlogboek, voortgangsgrafieken en persoonlijke doelen willen we gebruikers steeds beter laten zien welke vooruitgang zij boeken.\n\nZo brengt Luritma beweging, kracht en herstel samen in één persoonlijke trainingsomgeving.",
       "punten": [
         "Persoonlijk krachtlogboek",
         "Registratie van uitgevoerde trainingen",
@@ -118,9 +118,9 @@
       ],
       "bijgewerkt": "2026-11-24",
       "alineas": [
-        "Een belangrijk onderdeel van Atempo is het inzichtelijk maken van persoonlijke ontwikkeling.",
+        "Een belangrijk onderdeel van Luritma is het inzichtelijk maken van persoonlijke ontwikkeling.",
         "Met een krachtlogboek, voortgangsgrafieken en persoonlijke doelen willen we gebruikers steeds beter laten zien welke vooruitgang zij boeken.",
-        "Zo brengt Atempo beweging, kracht en herstel samen in één persoonlijke trainingsomgeving."
+        "Zo brengt Luritma beweging, kracht en herstel samen in één persoonlijke trainingsomgeving."
       ],
       "fase_label": "Gepland",
       "fase_emoji": "📋"
@@ -230,10 +230,10 @@
   ],
   "logboek": [
     {
-      "id": "atempo-001",
-      "app": "atempo",
+      "id": "luritma-001",
+      "app": "luritma",
       "titel": "Dubbele intensiteitsbewaking — hartslag & tempo",
-      "omschrijving": "Bij hartslaggestuurde hardlooptrainingen kan een onnauwkeurige hartslagmeting ertoe leiden dat gebruikers onbedoeld te snel gaan lopen. We ontwikkelen daarom een aanvullende controle waarbij hartslagzones worden gecombineerd met persoonlijke tempobandbreedtes. Hiermee kan Atempo helpen om tijdens intervaltrainingen binnen de gewenste trainingsintensiteit te blijven, ook wanneer de hartslagmeting minder betrouwbaar is. De uitbreiding wordt eerst getest binnen een persoonlijk account.",
+      "omschrijving": "Bij hartslaggestuurde hardlooptrainingen kan een onnauwkeurige hartslagmeting ertoe leiden dat gebruikers onbedoeld te snel gaan lopen. We ontwikkelen daarom een aanvullende controle waarbij hartslagzones worden gecombineerd met persoonlijke tempobandbreedtes. Hiermee kan Luritma helpen om tijdens intervaltrainingen binnen de gewenste trainingsintensiteit te blijven, ook wanneer de hartslagmeting minder betrouwbaar is. De uitbreiding wordt eerst getest binnen een persoonlijk account.",
       "punten": [
         "Persoonlijke tempobandbreedtes per hartslagzone",
         "Waarschuwingen tijdens intervaltrainingen",

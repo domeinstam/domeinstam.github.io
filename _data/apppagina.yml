@@ -18,21 +18,22 @@ algemeen:
   gerealiseerd_op: Gerealiseerd op
   bijgewerkt_op: Bijgewerkt
   toegelicht: Wat dit omvat
-atempo:
-  pagina_titel: Atempo · Move. Recover. Grow. · Rens Stam
-  beschrijving: "Atempo is een persoonlijke trainingsapp voor hardlopen, kracht, mobiliteit en herstel. Lees wat de app nu kan, waar we aan werken en wat er gepland staat."
-  naam: Atempo
+luritma:
+  pagina_titel: Luritma · Move. Recover. Grow. · Rens Stam
+  beschrijving: "Luritma is een persoonlijke trainingsapp voor hardlopen, kracht, mobiliteit en herstel. Lees wat de app nu kan, waar we aan werken en wat er gepland staat."
+  naam: Luritma
   slogan: Move. Recover. Grow.
+  pad: atempo  # map in het webadres: apps.domeinstam.nl/<pad>/
   app_url: https://atempo.web.app/
-  knop_open: Open Atempo
+  knop_open: Open Luritma
   afbeelding: img/atempo.jpg?v=3
-  afbeelding_alt: "Schermafbeelding van Atempo op een telefoon: het scherm Vandaag met de Atempo Coach."
-  thema_titel: Waar Atempo over gaat
+  afbeelding_alt: "Schermafbeelding van Luritma op een telefoon: het scherm Vandaag met de coach."
+  thema_titel: Waar Luritma over gaat
   themas: [Hardlopen, Beweging, Kracht, Mobiliteit, Herstel, Vitaliteit, Persoonlijke ontwikkeling]
   intro:
-    - Atempo richt zich op het ondersteunen van persoonlijke beweging, training, herstel en ontwikkeling.
+    - Luritma richt zich op het ondersteunen van persoonlijke beweging, training, herstel en ontwikkeling.
     - De toepassing brengt verschillende onderdelen van fysieke vitaliteit samen in één persoonlijke trainingsomgeving.
-  functies_titel: Wat Atempo nu kan
+  functies_titel: Wat Luritma nu kan
   functies_ondertitel: Dit is al beschikbaar in de app.
   functies:
     - titel: Hardlooptrainingen en schema's
@@ -42,7 +43,7 @@ atempo:
     - titel: Garmin-koppeling
       tekst: Via Intervals.icu gaan trainingen als gestructureerde training naar je Garmin-horloge en komen je gelopen runs terug in de app. Daarnaast kun je trainingen als FIT-bestand exporteren.
     - titel: Herstel en Dagcheck
-      tekst: "Met een korte Dagcheck vul je in hoe je je voelt. Atempo kijkt mee en stelt voor hoe de dag past: ruimte, rustiger aan of rust."
+      tekst: "Met een korte Dagcheck vul je in hoe je je voelt. Luritma kijkt mee en stelt voor hoe de dag past: ruimte, rustiger aan of rust."
     - titel: Krachtlog en oefeningen
       tekst: Een oefeninglijst en een krachtlogboek om uitgevoerde oefeningen te registreren.
     - titel: Routines
@@ -62,10 +63,10 @@ atempo:
     - titel: Krachtlogboek en voortgangsgrafieken
       tekst: Meer inzicht in vooruitgang over langere perioden.
   waar_titel: Waar werken we aan?
-  waar_ondertitel: De ontwikkeling van Atempo gaat stap voor stap.
-  waar_kop: Atempo blijft in beweging
+  waar_ondertitel: De ontwikkeling van Luritma gaat stap voor stap.
+  waar_kop: Luritma blijft in beweging
   waar_intro:
-    - Atempo is een persoonlijke trainingsapp voor hardlopen, kracht, mobiliteit en herstel. We ontwikkelen de app stap voor stap verder, met aandacht voor betrouwbaarheid, gebruiksgemak en persoonlijke begeleiding.
+    - Luritma is een persoonlijke trainingsapp voor hardlopen, kracht, mobiliteit en herstel. We ontwikkelen de app stap voor stap verder, met aandacht voor betrouwbaarheid, gebruiksgemak en persoonlijke begeleiding.
     - Onze planning begint bij het perfectioneren van de hardloopmodule. Daarna volgen krachttraining en mobiliteit, en meer inzicht in je persoonlijke vooruitgang.
     - Ons doel is een persoonlijke trainingsomgeving waarin beweging, kracht en herstel samenkomen. Een plek waar je bewust kunt trainen en je ontwikkeling kunt volgen.
   waar_slot: Move. Recover. Grow.
@@ -78,6 +79,7 @@ restavia:
   beschrijving: "Restavia is een app voor ademhaling, humming, ontspanning en bewustwording. Lees wat de app nu kan en hoe de ontwikkeling wordt bijgehouden."
   naam: Restavia
   slogan: Breathe. Feel. Flow.
+  pad: restavia
   app_url: https://restavia.web.app/
   knop_open: Open Restavia
   afbeelding: img/restavia.jpg?v=2
