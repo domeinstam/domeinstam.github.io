@@ -42,7 +42,7 @@
     <article class="feat app-feat {{ page.app }}">
       <div class="feat-text">
         <ul class="tags"><li class="tag">{{ alg.kicker | escape }}</li></ul>
-        <h1>{{ a.naam | escape }}</h1>
+        <h1>{{ a.naam | escape }}{% if page.app == "luritma" %}<svg class="maan" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 2.6A10 10 0 1 1 8.5 21.4A10 10 0 0 0 8.5 2.6Z"/></svg>{% endif %}</h1>
         <p class="slogan">{{ a.slogan | escape }}</p>
         {% for al in a.intro %}<p class="lead">{{ al | escape }}</p>
         {% endfor %}<ul class="themes" aria-label="{{ a.thema_titel | escape }}">{% for t in a.themas %}<li>{{ t | escape }}</li>{% endfor %}</ul>
