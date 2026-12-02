@@ -24,7 +24,7 @@ luritma:
   naam: Luritma
   slogan: Move. Recover. Grow.
   pad: luritma  # map in het webadres: apps.domeinstam.nl/<pad>/
-  app_url: https://atempo.web.app/
+  app_url: https://luritma.web.app/
   knop_open: Open Luritma
   afbeelding: img/luritma.jpg
   afbeelding_alt: "Schermafbeelding van Luritma op een telefoon: het scherm Vandaag met de coach."
