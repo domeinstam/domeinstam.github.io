@@ -1,4 +1,4 @@
-# Teksten van de app-pagina's (apps.domeinstam.nl/atempo en /restavia). De ontwikkelplanning en het logboek staan NIET hier maar in
+# Teksten van de app-pagina's (apps.domeinstam.nl/luritma en /restavia). De ontwikkelplanning en het logboek staan NIET hier maar in
 # _data/ontwikkeling.json (gegenereerd uit het ontwikkelregister).
 algemeen:
   kicker: Domein Stam · Apps
@@ -23,10 +23,10 @@ luritma:
   beschrijving: "Luritma is een persoonlijke trainingsapp voor hardlopen, kracht, mobiliteit en herstel. Lees wat de app nu kan, waar we aan werken en wat er gepland staat."
   naam: Luritma
   slogan: Move. Recover. Grow.
-  pad: atempo  # map in het webadres: apps.domeinstam.nl/<pad>/
+  pad: luritma  # map in het webadres: apps.domeinstam.nl/<pad>/
   app_url: https://atempo.web.app/
   knop_open: Open Luritma
-  afbeelding: img/atempo.jpg?v=3
+  afbeelding: img/luritma.jpg
   afbeelding_alt: "Schermafbeelding van Luritma op een telefoon: het scherm Vandaag met de coach."
   thema_titel: Waar Luritma over gaat
   themas: [Hardlopen, Beweging, Kracht, Mobiliteit, Herstel, Vitaliteit, Persoonlijke ontwikkeling]
