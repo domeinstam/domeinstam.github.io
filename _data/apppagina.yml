@@ -41,8 +41,8 @@ luritma:
       tekst: Persoonlijke hardloopschema's in acht niveaus, met intervaltrainingen waarin je hardloopt en wandelt. Je kiest zelf het programma waarmee je traint.
     - titel: Hartslagzones
       tekst: Vijf intensiteiten, van Herstel tot Zeer intensief, berekend uit je leeftijd of je eigen maximale hartslag. Het hartslagbereik staat bij elke training.
-    - titel: Garmin-koppeling
-      tekst: Via Intervals.icu gaan trainingen als gestructureerde training naar je Garmin-horloge en komen je gelopen runs terug in de app. Daarnaast kun je trainingen als FIT-bestand exporteren.
+    - titel: Trainen met Garmin
+      tekst: Via Intervals.icu zet je een training uit Luritma op je Garmin-horloge. Na het lopen zie je de training terug in Luritma.
     - titel: Herstel en Dagcheck
       tekst: "Met een korte Dagcheck vul je in hoe je je voelt. Luritma kijkt mee en stelt voor hoe de dag past: ruimte, rustiger aan of rust."
     - titel: Krachtlog en oefeningen
@@ -57,6 +57,8 @@ luritma:
       tekst: Trends, metingen en je Garmin-activiteiten bij elkaar, zodat je je ontwikkeling kunt volgen.
   in_ontwikkeling_titel: In ontwikkeling
   in_ontwikkeling:
+    - titel: "Rechtstreekse Garmin-koppeling: aangevraagd"
+      tekst: Domein Stam heeft rechtstreekse toegang tot Garmin aangevraagd. Keurt Garmin dat goed, dan heb je straks geen Intervals.icu-account meer nodig.
     - titel: Dubbele intensiteitsbewaking
       tekst: Hartslag en tempo samen bewaken tijdens hardlooptrainingen. Wordt eerst getest in een persoonlijk account.
     - titel: Mobiliteit en een uitgebreidere oefenbibliotheek
