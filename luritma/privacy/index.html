@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://apps.domeinstam.nl/luritma/privacy/">
+<title>Luritma — Privacy</title>
+<link rel="icon" href="/img/logo/icoon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/logo/icoon-32.png" sizes="32x32" type="image/png">
+<style>
+  :root{--ink:#2A4560;--text:#2B3F52;--muted:#5D7183;--line:#DCE6EC;--paper:#FAFAF7;--ice:#E6F3F7;--amber-bg:#FBF1DD;--amber-ink:#7A4B00}
+  body{margin:0;background:var(--paper);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+  main{max-width:720px;margin:0 auto;padding:32px 16px 48px}
+  h1{color:var(--ink);font-size:26px;margin:0 0 4px}
+  h2{color:var(--ink);font-size:18px;margin:28px 0 6px}
+  h3{color:var(--ink);font-size:15px;margin:18px 0 4px}
+  p.sub{color:var(--muted);margin:0 0 20px}
+  ul{padding-left:20px}
+  .note:target{outline:2px solid var(--amber-ink)}
+  .note{margin-top:10px;padding:12px 14px;background:var(--amber-bg);color:var(--amber-ink);border-radius:10px;font-size:14.5px}
+  .en{margin-top:36px;padding:16px 18px;background:var(--ice);border:1px solid var(--line);border-radius:12px}
+  .en h2{margin-top:0}
+  footer{color:var(--muted);font-size:13px;margin-top:32px}
+  a{color:#04717C}
+</style>
+</head>
+<body>
+<main>
+  <h1>Luritma — privacyverklaring</h1>
+  <p class="sub">Move. Recover. Grow. · Alfaversie · Laatst bijgewerkt: 3 december 2026</p>
+
+  <div class="note" id="alfa">Luritma is nog in ontwikkeling (alfaversie) en kan fouten bevatten. Gebruik de app op eigen risico en bewaar belangrijke gegevens ook zelf.</div>
+
+  <h2>Wat Luritma is</h2>
+  <p>Luritma is een trainings- en herstelapp. Iedereen kan een eigen, gratis account aanmaken. Elk account heeft zijn eigen, van andere accounts afgeschermde gegevens — er wordt niets gedeeld of samengevoegd tussen gebruikers.</p>
+  <p>Een account is niet verplicht: de app werkt ook zonder in te loggen, met alle gegevens dan alleen in je eigen browser (zie "Zonder account" hieronder).</p>
+
+  <h2>Wie dit beheert</h2>
+  <p>Luritma is een handelsnaam van Domein Stam (KVK 92370802). Vragen? Zie "Contact" onderaan. De beheerder kan de gegevens van accounts inzien, ook hoe de app wordt gebruikt, om Luritma te verbeteren en te helpen bij vragen. Andere gebruikers kunnen niet bij jouw gegevens.</p>
+
+  <h2>Welke gegevens</h2>
+  <p>Afhankelijk van wat je zelf invult, kan dit onder meer zijn: je naam of alias, geboortedatum, lichaamsgewicht, trainings- en herstelgeschiedenis, hartslag- en slaapgegevens, pijn/blessures, hoe je je voelt en (optioneel) of je een sporthorloge hebt en van welk merk, en welke trainingsspullen je hebt (zoals een kettlebell en het gewicht ervan). Dit zijn gezondheidsgerelateerde gegevens — we gaan daar extra zorgvuldig mee om (zie "Gezondheidsgegevens" hieronder). Je bepaalt zelf wat je invult; velden die je leeg laat, worden niet verzonden of opgeslagen.</p>
+
+  <h2>Wat we vragen bij het aanmaken van een account</h2>
+  <p>Je kunt bij een training optioneel een korte <b>intentie</b> en achteraf een regel <b>dankbaarheid</b> invullen, en routines zoals een stil moment gebruiken. Dat zijn vrije teksten die alleen jij invult; ze blijven in je account. Je kunt ze altijd wissen.</p>
+  <p>In de app staat een link naar <b>Restavia</b>, een andere app van dezelfde maker. Die link deelt geen gegevens: hij opent gewoon een andere website in een nieuw tabblad.</p>
+  <p>Naast je e-mailadres en wachtwoord kun je optioneel een <b>naam of alias</b>, je <b>geboortedatum</b> en je <b>gewicht</b> invullen. Niets hiervan is verplicht: vul alleen in wat je wilt delen en gebruik gerust een alias. Je geboortedatum gebruiken we om je hartslagbereik te berekenen (zonder geboortedatum is er geen hartslagdoel); je naam of alias tonen we in de app. Je kunt alles op elk moment wijzigen of verwijderen bij Mijn profiel, en je account met al je gegevens verwijderen.</p>
+
+  <h2>Met account: waar je gegevens staan</h2>
+  <ul>
+    <li>Na het aanmaken van een account (e-mailadres + wachtwoord) staan je gegevens in je browser én, versleuteld onderweg, in een beveiligde Firebase-database (Google Cloud, regio Europa). Andere gebruikers kunnen niet bij jouw gegevens — dat wordt afgedwongen door de beveiligingsregels van de database zelf, niet alleen door de app.</li>
+    <li>Wachtwoorden worden niet door Luritma zelf opgeslagen; dat doet Firebase Authentication (Google), volgens hun eigen beveiligingsstandaarden.</li>
+    <li>Er worden geen cookies voor tracking of advertenties gebruikt en er is geen analysesoftware van andere bedrijven.</li>
+    <li>Gegevens worden niet verkocht en niet met derden gedeeld, behalve wat je zelf naar Intervals.icu stuurt (zie hieronder).</li>
+  </ul>
+
+  <h2>Zonder account</h2>
+  <p>Gebruik je de app zonder in te loggen, dan blijft alles alleen in je eigen browser staan (lokale opslag). Er gaat dan niets naar een server. Wis je je browsergegevens, dan ben je die gegevens kwijt — maak in dat geval zelf een back-up (zie "Je eigen kopie").</p>
+
+  <h2 id="kopie">Je eigen kopie</h2>
+  <p>Je kunt op elk moment zelf een volledige kopie van je gegevens downloaden (JSON-bestand of HTML-bestand), via de app zelf (Meer → Data &amp; back-up). Bewaar zo'n bestand alleen op je eigen apparaat of in je eigen, afgeschermde opslag — het bevat al je persoonlijke en gezondheidsgegevens.</p>
+
+  <h2>Account en gegevens verwijderen</h2>
+  <p>Je kunt je account en al je gegevens zelf, definitief verwijderen via Meer → Mijn profiel → "Account en alle gegevens verwijderen". Dit kan niet ongedaan worden gemaakt: eerst worden je trainingsgegevens uit de database verwijderd, daarna je account zelf. Maak van tevoren een eigen back-up als je iets wilt bewaren.</p>
+
+  <h2>Gezondheidsgegevens</h2>
+  <p>Gegevens zoals hartslag, slaap, pijn en gewicht zijn een bijzondere categorie persoonsgegevens. Je vult deze vrijwillig in; dat vormt de grondslag voor de verwerking ervan. We nemen redelijke technische maatregelen (versleuteling onderweg, afgeschermde toegang per account), maar dit is een kleine, nog in ontwikkeling zijnde app, geen medisch product. Gebruik Luritma niet als vervanging voor medisch advies.</p>
+
+  <h2>Koppeling met Intervals.icu</h2>
+  <ul>
+    <li>Je kunt Luritma zelf verbinden met je eigen Intervals.icu-account (OAuth met PKCE). Luritma vraagt alleen het recht om je trainingsagenda te beheren (CALENDAR:WRITE) en je eigen activiteiten en dagwaarden te lezen (ACTIVITY:READ en WELLNESS:READ), zodat een gelopen training aan de geplande training gekoppeld kan worden en herstelwaarden (zoals HRV, rustpols en slaap) in de grafieken verschijnen.</li>
+    <li>Luritma plaatst, wijzigt en verwijdert alleen geplande trainingen die Luritma zelf heeft aangemaakt. Andere agenda-items worden niet aangeraakt.</li>
+    <li>Het toegangsbewijs wordt op je eigen apparaat bewaard, in de opslag van je browser, zodat je niet steeds opnieuw hoeft te verbinden en wijzigingen vanzelf naar je trainingsagenda gaan. Het komt niet in back-ups, exports of de cloud. Wie jouw browser of apparaat kan gebruiken, kan ook deze verbinding gebruiken: gebruik de koppeling daarom niet op een gedeelde computer.</li>
+    <li>Het toegangsbewijs wordt van je apparaat gewist als je de verbinding verbreekt, uitlogt, je account verwijdert, met een andere gebruiker inlogt of kiest voor Opnieuw beginnen. Je kunt de verbinding op elk moment verbreken, in Luritma of in Intervals.icu.</li>
+  </ul>
+
+  <h2>Jouw rechten</h2>
+  <p>Je hebt recht op inzage (zie "Je eigen kopie"), rectificatie (pas je gegevens zelf aan in de app), verwijdering (zie hierboven) en het intrekken van de Intervals.icu-koppeling. Vragen of een verzoek dat je niet zelf via de app kunt regelen: zie "Contact".</p>
+
+  <h2>Contact</h2>
+  <p>Vragen over deze app of over je gegevens: neem contact op via <a href="https://domeinstam.nl/#contact">domeinstam.nl</a>.</p>
+
+  <section class="en" lang="en">
+    <h2>Summary in English</h2>
+    <p>Luritma (a trade name of Domein Stam, KVK 92370802) is a training and recovery app, currently in alpha. Anyone can create a free account; each account's data is isolated from every other account. An account is optional — without one, all data stays only in your own browser. With an account, data (which can include health-related information such as heart rate, sleep, pain and weight) is stored in your browser and in a secured Firebase database (Google Cloud, EU region), access-restricted to your own account by the database's own security rules. Passwords are handled by Firebase Authentication, not stored by Luritma itself. You can export a full copy of your data at any time, and permanently delete your account and all data yourself. The app owner has a separate, access-restricted admin tool to view an account list, look up one account's data for support (logged), and block or delete accounts. The optional Intervals.icu connection uses OAuth with PKCE and only the CALENDAR:WRITE, ACTIVITY:READ and WELLNESS:READ scopes; Luritma only creates, updates or deletes planned workouts it created itself. No tracking, no analytics, no data is sold or shared with third parties beyond what you send to Intervals.icu yourself.</p>
+  </section>
+
+  <footer>Luritma · een app van Domein Stam · <a href="https://luritma.web.app/">naar de app</a> · <a href="/luritma/">over Luritma</a></footer>
+</main>
+</body>
+</html>
