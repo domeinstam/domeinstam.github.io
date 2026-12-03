@@ -57,8 +57,8 @@ luritma:
       tekst: Trends, metingen en je Garmin-activiteiten bij elkaar, zodat je je ontwikkeling kunt volgen.
   in_ontwikkeling_titel: In ontwikkeling
   in_ontwikkeling:
-    - titel: "Rechtstreekse Garmin-koppeling: aangevraagd"
-      tekst: Domein Stam heeft rechtstreekse toegang tot Garmin aangevraagd. Keurt Garmin dat goed, dan heb je straks geen Intervals.icu-account meer nodig.
+    - titel: Rechtstreekse koppeling met je sporthorloge
+      tekst: Trainingen naar je horloge en je runs terug in Luritma, zonder tussenstap via Intervals.icu.
     - titel: Dubbele intensiteitsbewaking
       tekst: Hartslag en tempo samen bewaken tijdens hardlooptrainingen. Wordt eerst getest in een persoonlijk account.
     - titel: Mobiliteit en een uitgebreidere oefenbibliotheek
