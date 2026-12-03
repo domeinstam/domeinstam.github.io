@@ -51,7 +51,7 @@
     <li>Na het aanmaken van een account (e-mailadres + wachtwoord) staan je gegevens in je browser én, versleuteld onderweg, in een beveiligde Firebase-database (Google Cloud, regio Europa). Andere gebruikers kunnen niet bij jouw gegevens — dat wordt afgedwongen door de beveiligingsregels van de database zelf, niet alleen door de app.</li>
     <li>Wachtwoorden worden niet door Luritma zelf opgeslagen; dat doet Firebase Authentication (Google), volgens hun eigen beveiligingsstandaarden.</li>
     <li>Er worden geen cookies voor tracking of advertenties gebruikt en er is geen analysesoftware van andere bedrijven.</li>
-    <li>Gegevens worden niet verkocht en niet met derden gedeeld, behalve wat je zelf naar Intervals.icu stuurt (zie hieronder).</li>
+    <li>Gegevens worden niet verkocht en niet met derden gedeeld, behalve wat je zelf naar Intervals.icu of Garmin Connect stuurt (zie hieronder).</li>
   </ul>
 
   <h2>Zonder account</h2>
@@ -74,15 +74,26 @@
     <li>Het toegangsbewijs wordt van je apparaat gewist als je de verbinding verbreekt, uitlogt, je account verwijdert, met een andere gebruiker inlogt of kiest voor Opnieuw beginnen. Je kunt de verbinding op elk moment verbreken, in Luritma of in Intervals.icu.</li>
   </ul>
 
+  <h2>Koppeling met Garmin Connect (in voorbereiding)</h2>
+  <ul>
+    <li>Je kunt Luritma zelf verbinden met je eigen Garmin Connect-account. Je geeft daarvoor toestemming bij Garmin en kunt die altijd intrekken, in Luritma of in Garmin Connect.</li>
+    <li>Luritma stuurt de trainingen die je in Luritma plant naar je Garmin Connect-agenda, zodat ze op je horloge komen.</li>
+    <li>Luritma ontvangt van Garmin de activiteiten die je met je horloge vastlegt, zoals datum, duur, afstand, tempo en hartslag. Daarmee koppelt Luritma een gelopen training aan je geplande training en toont het je voortgang.</li>
+    <li>Als je dat in Garmin Connect toestaat, ontvangt Luritma ook je dagwaarden, zoals slaap, rusthartslag en HRV, om je herstel en dagadvies te tonen.</li>
+    <li>Garmin-gegevens staan in je eigen, afgeschermde deel van de database en worden verwerkt door de serverfuncties van Luritma. Beide draaien bij Google Firebase (Google Cloud, regio Europa/België). Google is daarbij de hostingpartij; geen andere partij ontvangt of verwerkt Garmin-gegevens.</li>
+    <li>Garmin-gegevens worden niet verkocht of gedeeld, niet gebruikt voor reclame, niet verwerkt door AI-systemen en niet gebruikt om AI te trainen.</li>
+    <li>Inzien, exporteren, aanpassen en verwijderen gaat zoals bij je andere gegevens (zie "Je eigen kopie" en "Account en gegevens verwijderen"). Verbreek je de verbinding, dan haalt Luritma niets meer op bij Garmin.</li>
+  </ul>
+
   <h2>Jouw rechten</h2>
-  <p>Je hebt recht op inzage (zie "Je eigen kopie"), rectificatie (pas je gegevens zelf aan in de app), verwijdering (zie hierboven) en het intrekken van de Intervals.icu-koppeling. Vragen of een verzoek dat je niet zelf via de app kunt regelen: zie "Contact".</p>
+  <p>Je hebt recht op inzage (zie "Je eigen kopie"), rectificatie (pas je gegevens zelf aan in de app), verwijdering (zie hierboven) en het intrekken van de koppeling met Intervals.icu of Garmin Connect. Vragen of een verzoek dat je niet zelf via de app kunt regelen: zie "Contact".</p>
 
   <h2>Contact</h2>
   <p>Vragen over deze app of over je gegevens: neem contact op via <a href="https://domeinstam.nl/#contact">domeinstam.nl</a>.</p>
 
   <section class="en" lang="en">
     <h2>Summary in English</h2>
-    <p>Luritma (a trade name of Domein Stam, KVK 92370802) is a training and recovery app, currently in alpha. Anyone can create a free account; each account's data is isolated from every other account. An account is optional — without one, all data stays only in your own browser. With an account, data (which can include health-related information such as heart rate, sleep, pain and weight) is stored in your browser and in a secured Firebase database (Google Cloud, EU region), access-restricted to your own account by the database's own security rules. Passwords are handled by Firebase Authentication, not stored by Luritma itself. You can export a full copy of your data at any time, and permanently delete your account and all data yourself. The app owner has a separate, access-restricted admin tool to view an account list, look up one account's data for support (logged), and block or delete accounts. The optional Intervals.icu connection uses OAuth with PKCE and only the CALENDAR:WRITE, ACTIVITY:READ and WELLNESS:READ scopes; Luritma only creates, updates or deletes planned workouts it created itself. No tracking, no analytics, no data is sold or shared with third parties beyond what you send to Intervals.icu yourself.</p>
+    <p>Luritma (a trade name of Domein Stam, KVK 92370802) is a training and recovery app, currently in alpha. Anyone can create a free account; each account's data is isolated from every other account. An account is optional — without one, all data stays only in your own browser. With an account, data (which can include health-related information such as heart rate, sleep, pain and weight) is stored in your browser and in a secured Firebase database (Google Cloud, EU region), access-restricted to your own account by the database's own security rules. Passwords are handled by Firebase Authentication, not stored by Luritma itself. You can export a full copy of your data at any time, and permanently delete your account and all data yourself. The app owner has a separate, access-restricted admin tool to view an account list, look up one account's data for support (logged), and block or delete accounts. The optional Intervals.icu connection uses OAuth with PKCE and only the CALENDAR:WRITE, ACTIVITY:READ and WELLNESS:READ scopes; Luritma only creates, updates or deletes planned workouts it created itself. A direct Garmin Connect connection is in preparation: with your consent, Luritma will send your planned workouts to your Garmin Connect calendar and receive your activities and, if you allow it in Garmin Connect, daily values such as sleep, resting heart rate and HRV, to show your own training and recovery. Garmin data is stored in your own access-restricted part of the database and processed by Luritma's server functions, both on Google Firebase (Google Cloud, EU region, Belgium); no other party receives or processes Garmin data. Garmin data is never sold or shared, not used for advertising, not processed by AI systems and not used to train AI. You can withdraw consent at any time in Luritma or in Garmin Connect. No tracking, no analytics, no data is sold or shared with third parties beyond what you send to Intervals.icu or Garmin Connect yourself.</p>
   </section>
 
   <footer>Luritma · een app van Domein Stam · <a href="https://luritma.web.app/">naar de app</a> · <a href="/luritma/">over Luritma</a></footer>
