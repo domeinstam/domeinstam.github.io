@@ -91,6 +91,7 @@ collections:
                 label_singular: alinea
                 field: { label: Alinea, name: alinea, widget: text }
               - { label: Tekst bij het slotje, name: slot, widget: string }
+              - { label: Regel "geactualiseerd" (mag leeg), name: bijgewerkt, widget: string, required: false }
               - label: Stappen
                 name: stappen
                 widget: list

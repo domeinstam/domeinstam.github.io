@@ -116,11 +116,12 @@
           {% endfor %}<div>
             <span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>{{ t.onlysun.slot | escape }}</span>
           </div>
+          {% if t.onlysun.bijgewerkt %}<p class="fine">{{ t.onlysun.bijgewerkt | escape }}</p>{% endif %}
           <ol class="flow" aria-label="Zo werkt {{ t.onlysun.naam | escape }}">
             {% for stap in t.onlysun.stappen %}<li><div><b>{{ stap.titel | escape }}</b><span>{{ stap.tekst | escape }}</span></div></li>
             {% endfor %}</ol>
         </div>
-        <figure class="phone"><img src="img/onlysun.jpg" width="585" height="1170" loading="lazy" decoding="async" alt="Voorbeeld van Only Sun op een telefoon: de zon levert 4,9 kW, waarvan 4,2 kW naar de auto gaat."></figure>
+        <figure class="phone"><img src="img/onlysun.jpg?v=2" width="585" height="1170" loading="lazy" decoding="async" alt="Voorbeeld van de Only Sun-app op een telefoon: de zon levert 4,6 kW, waarvan 3,4 kW naar de auto gaat; de accu staat op 64% met doel 80%."></figure>
       </article>
 
       <article class="biz edu reveal">

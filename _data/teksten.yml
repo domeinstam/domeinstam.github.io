@@ -37,17 +37,19 @@ onlysun:
   slogan: Laden op de zon.
   alineas:
     - "Mijn auto laadt zoveel mogelijk met stroom afkomstig van de zonnepanelen. Only Sun kijkt hoeveel zonne-energie er over is en laat de laadpaal precies dat gebruiken: schijnt de zon volop, dan laadt hij sneller; schuift er een wolk voor, dan laadt hij rustiger."
-    - "Een natuurlijke aanpak: meebewegen met de zon, in plaats van er tegenin. Het draait lokaal op een eigen server, met een eenvoudig dashboard als kijkvenster."
-  slot: Draait lokaal · niet openbaar
+    - "Een natuurlijke aanpak: meebewegen met de zon, in plaats van er tegenin. Het draait semi-lokaal: de regeling zelf draait thuis op een eigen server, de app op mijn telefoon en de nachtreserve draaien in de cloud. Die reserve neemt 's nachts het laden in het daltarief over."
+    - "In de winter levert de zon weinig op. Dan laadt Only Sun de auto slim in het dal: 's nachts, in het weekend en op feestdagen, als het daltarief geldt. Ik stel in tot hoeveel procent de accu moet laden, en Only Sun plant het laden zo dat dit op tijd klaar is."
+  slot: Semi-lokaal · niet openbaar
+  bijgewerkt: Geactualiseerd op 4 december 2026.
   stappen:
     - titel: Zon meten
       tekst: Wat de panelen opwekken en het huis verbruikt.
     - titel: Overschot berekenen
-      tekst: Hoeveel zonnestroom er over is voor de auto.
+      tekst: Hoeveel zonnestroom er nu over is en wat de zon nog levert.
     - titel: Meebewegen
       tekst: De laadpaal laadt mee met de zon.
     - titel: Nacht
-      tekst: Wat de zon niet haalt, volgt 's nachts volgens plan.
+      tekst: Wat de zon niet haalt, laadt 's nachts bij in het daltarief.
 spellen:
   label: Educatief
   status: Online
