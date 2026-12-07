@@ -43,7 +43,6 @@ collections:
               - { label: Introductietekst, name: tekst, widget: text }
               - { label: Knop naar de apps, name: knop_apps, widget: string }
               - { label: Knop Over mij, name: knop_over_mij, widget: string }
-              - { label: "Portretfoto (liefst vierkant, gezicht in het midden; leeg = huidige foto)", name: foto, widget: image, required: false, choose_url: false, media_libraries: { default: { config: { slugify_filename: true, transformations: { raster_image: { format: webp, quality: 85, width: 1000, height: 1000 } } } } } }
 
           - label: 01 Apps (kop)
             name: apps
