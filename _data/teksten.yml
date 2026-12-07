@@ -11,6 +11,7 @@ intro:
   tekst: "Hier vind je apps en digitale hulpmiddelen die ik zelf ontwikkel. Ik vertaal ideeën naar praktische toepassingen, met aandacht voor inhoud, structuur en gebruiksgemak. Sommige zijn al te gebruiken; andere zijn nog in ontwikkeling."
   knop_apps: Bekijk de apps
   knop_over_mij: Over mij
+  foto: /img/rens.jpg
 apps:
   titel: Apps waar ik aan werk
   ondertitel: Van eerste idee tot werkende toepassing.
