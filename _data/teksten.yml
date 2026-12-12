@@ -1,4 +1,5 @@
-# Teksten van apps.domeinstam.nl. Te bewerken via apps.domeinstam.nl/admin
+# Teksten van apps.domeinstam.nl. Te bewerken via domeinstam.nl/admin (Teksten van apps.domeinstam.nl).
+# Wordt na opslaan automatisch overgezet naar de apps-site (zie .github/workflows/apps-teksten.yml).
 pagina:
   titel: Apps · Rens Stam
   beschrijving: "De apps waar Rens Stam (Domein Stam) aan werkt: Luritma, Restavia, Only Sun en topografiespellen om mee te oefenen."
