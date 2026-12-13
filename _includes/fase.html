@@ -1,0 +1,11 @@
+{%- assign p = include.p -%}
+<div class="phase">
+  <div>
+    <span class="st st-{{ p.fase }}">{{ p.fase_emoji }} {{ p.fase_label }}</span>
+    <h3>{{ p.kop | escape }}</h3>
+    {%- for al in p.alineas %}
+    <p>{{ al | escape }}</p>
+    {%- endfor %}
+  </div>
+  <ul class="chips">{% for x in p.punten %}<li>{{ x | escape }}</li>{% endfor %}</ul>
+</div>

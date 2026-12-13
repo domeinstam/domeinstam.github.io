@@ -1,4 +1,28 @@
-{% assign alg = site.data.apppagina.algemeen %}{% assign a = site.data.apppagina[page.app] %}{% assign o = site.data.ontwikkeling %}{% assign plan = o.planning | where: "app", page.app %}{% assign log = o.logboek | where: "app", page.app %}{% if page.app == "luritma" %}{% assign andere = "restavia" %}{% else %}{% assign andere = "luritma" %}{% endif %}{% assign b = site.data.apppagina[andere] %}<!doctype html>
+{%- assign alg = site.data.apppagina.algemeen -%}
+{%- assign a = site.data.apppagina[page.app] -%}
+{%- assign plan = site.data.ontwikkeling.planning | where: "app", page.app -%}
+{%- assign log = site.data.ontwikkeling.logboek | where: "app", page.app -%}
+{%- if page.app == "luritma" -%}
+  {%- assign b = site.data.apppagina.restavia -%}
+{%- else -%}
+  {%- assign b = site.data.apppagina.luritma -%}
+{%- endif -%}
+{%- comment -%}
+  Fasen in ontwikkeling of test staan uitgelicht. Is er geen, dan de eerste fase van de planning.
+{%- endcomment -%}
+{%- assign actief = 0 -%}
+{%- for p in plan -%}
+  {%- if p.fase == "ontwikkeling" or p.fase == "test" -%}{%- assign actief = actief | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
+{%- assign focus_id = "" -%}
+{%- if actief == 0 and plan.size > 0 -%}{%- assign focus_id = plan[0].id -%}{%- endif -%}
+{%- assign toekomst = 0 -%}
+{%- for p in plan -%}
+  {%- unless p.fase == "ontwikkeling" or p.fase == "test" or p.fase == "gerealiseerd" or p.id == focus_id -%}
+    {%- assign toekomst = toekomst | plus: 1 -%}
+  {%- endunless -%}
+{%- endfor -%}
+<!doctype html>
 <html lang="nl">
 <head>
 <meta charset="utf-8">
@@ -21,7 +45,8 @@
 <link rel="icon" href="/img/logo/icoon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/img/logo/icoon-180.png">
 <meta name="theme-color" content="#F4EFE5">
-<style>{% include stijl.css %}{% include appspagina.css %}</style>
+<link rel="stylesheet" href="/css/site.css?v=1">
+<link rel="stylesheet" href="/css/apppagina.css?v=1">
 </head>
 <body class="app-page app-{{ page.app }}">
 <a class="skip" href="#inhoud">Naar de inhoud</a>
@@ -29,7 +54,10 @@
 <div class="hero-shell">
 <div class="wrap app-top">
   <div class="top">
-    <a class="brand-logo" href="https://domeinstam.nl/" aria-label="Domein Stam, naar domeinstam.nl"><img src="/img/logo/boom-logo.svg" width="284" height="352" alt=""><span class="brand-name">Domein Stam</span></a>
+    <a class="brand-logo" href="https://domeinstam.nl/" aria-label="Domein Stam, naar domeinstam.nl">
+      <img src="/img/logo/boom-logo.svg" width="284" height="352" alt="">
+      <span class="brand-name">Domein Stam</span>
+    </a>
     <nav class="nav app-nav" aria-label="Hoofdmenu">
       <a class="ul" href="/">{{ alg.alle_apps | escape }}</a>
       <a class="ul"{% if page.app == "luritma" %} aria-current="page"{% endif %} href="/luritma/">Luritma</a>
@@ -42,16 +70,29 @@
     <article class="feat app-feat {{ page.app }}">
       <div class="feat-text">
         <ul class="tags"><li class="tag">{{ alg.kicker | escape }}</li></ul>
-        <h1>{{ a.naam | escape }}{% if page.app == "luritma" %}<svg class="maan" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 2.6A10 10 0 1 1 8.5 21.4A10 10 0 0 0 8.5 2.6Z"/></svg>{% endif %}</h1>
+        <h1>
+          {{- a.naam | escape -}}
+          {%- if page.app == "luritma" -%}
+          <svg class="maan" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M8.5 2.6A10 10 0 1 1 8.5 21.4A10 10 0 0 0 8.5 2.6Z"/>
+          </svg>
+          {%- endif -%}
+        </h1>
         <p class="slogan">{{ a.slogan | escape }}</p>
-        {% for al in a.intro %}<p class="lead">{{ al | escape }}</p>
-        {% endfor %}<ul class="themes" aria-label="{{ a.thema_titel | escape }}">{% for t in a.themas %}<li>{{ t | escape }}</li>{% endfor %}</ul>
+        {%- for al in a.intro %}
+        <p class="lead">{{ al | escape }}</p>
+        {%- endfor %}
+        <ul class="themes" aria-label="{{ a.thema_titel | escape }}">
+          {% for thema in a.themas %}<li>{{ thema | escape }}</li>{% endfor %}
+        </ul>
         <div class="app-ctas">
           <a class="btn-open" href="{{ a.app_url }}">{{ a.knop_open | escape }} <span aria-hidden="true">→</span></a>
           <a class="btn-back" href="/"><span aria-hidden="true">←</span> {{ alg.terug_overzicht | escape }}</a>
         </div>
       </div>
-      <figure class="phone"><img src="/{{ a.afbeelding }}" width="585" height="1170" decoding="async" alt="{{ a.afbeelding_alt | escape }}"></figure>
+      <figure class="phone">
+        <img src="/{{ a.afbeelding }}" width="585" height="1170" decoding="async" alt="{{ a.afbeelding_alt | escape }}">
+      </figure>
     </article>
   </header>
 </div>
@@ -60,80 +101,117 @@
 <main id="inhoud">
   <section class="sec" aria-labelledby="h-functies">
     <div class="wrap">
-      <div class="sec-head"><div><span class="num">01</span><h2 id="h-functies">{{ a.functies_titel | escape }}</h2></div><p>{{ a.functies_ondertitel | escape }}</p></div>
-      <div class="fn-grid">
-        {% for f in a.functies %}<div class="fn"><h3>{{ f.titel | escape }}</h3><p>{{ f.tekst | escape }}</p></div>
-        {% endfor %}
+      <div class="sec-head">
+        <div><span class="num">01</span><h2 id="h-functies">{{ a.functies_titel | escape }}</h2></div>
+        <p>{{ a.functies_ondertitel | escape }}</p>
       </div>
-      {% if a.in_ontwikkeling.size > 0 %}<h3 class="soon-head">{{ a.in_ontwikkeling_titel | escape }}</h3>
       <div class="fn-grid">
-        {% for f in a.in_ontwikkeling %}<div class="fn soon"><h3>{{ f.titel | escape }}</h3><p>{{ f.tekst | escape }}</p></div>
-        {% endfor %}
-      </div>{% endif %}
+        {%- for f in a.functies %}
+        <div class="fn"><h3>{{ f.titel | escape }}</h3><p>{{ f.tekst | escape }}</p></div>
+        {%- endfor %}
+      </div>
+      {%- if a.in_ontwikkeling.size > 0 %}
+      <h3 class="soon-head">{{ a.in_ontwikkeling_titel | escape }}</h3>
+      <div class="fn-grid">
+        {%- for f in a.in_ontwikkeling %}
+        <div class="fn soon"><h3>{{ f.titel | escape }}</h3><p>{{ f.tekst | escape }}</p></div>
+        {%- endfor %}
+      </div>
+      {%- endif %}
     </div>
   </section>
 
   <section class="sec biz-sec" aria-labelledby="h-waar">
     <div class="wrap">
-      <div class="sec-head"><div><span class="num">02</span><h2 id="h-waar">{{ a.waar_titel | escape }}</h2></div><p>{{ a.waar_ondertitel | escape }}</p></div>
-      {% if a.waar_kop %}<div class="waar-intro">
+      <div class="sec-head">
+        <div><span class="num">02</span><h2 id="h-waar">{{ a.waar_titel | escape }}</h2></div>
+        <p>{{ a.waar_ondertitel | escape }}</p>
+      </div>
+      {%- if a.waar_kop %}
+      <div class="waar-intro">
         <h3>{{ a.waar_kop | escape }}</h3>
-        {% for al in a.waar_intro %}<p>{{ al | escape }}</p>
-        {% endfor %}{% if a.waar_slot %}<p class="waar-slot">{{ a.waar_slot | escape }}</p>{% endif %}
-      </div>{% endif %}
-      {% assign actief = 0 %}{% for p in plan %}{% if p.fase == "ontwikkeling" or p.fase == "test" %}{% assign actief = actief | plus: 1 %}{% endif %}{% endfor %}{% assign focus_id = "" %}{% if actief == 0 and plan.size > 0 %}{% assign focus_id = plan[0].id %}{% endif %}
-      {% if plan.size > 0 %}
+        {%- for al in a.waar_intro %}
+        <p>{{ al | escape }}</p>
+        {%- endfor %}
+        {%- if a.waar_slot %}
+        <p class="waar-slot">{{ a.waar_slot | escape }}</p>
+        {%- endif %}
+      </div>
+      {%- endif %}
+      {%- if plan.size > 0 %}
       <ol class="tl{% if plan.size == 4 %} tl-4{% endif %}">
-        {% for p in plan %}<li{% if p.fase == "ontwikkeling" or p.fase == "test" or p.id == focus_id %} class="is-now"{% endif %}><b>{{ p.titel | escape }}</b><span><span class="st st-{{ p.fase }}">{{ p.fase_emoji }} {{ p.fase_label }}</span></span></li>
-        {% endfor %}
+        {%- for p in plan %}
+        <li{% if p.fase == "ontwikkeling" or p.fase == "test" or p.id == focus_id %} class="is-now"{% endif %}>
+          <b>{{ p.titel | escape }}</b>
+          <span><span class="st st-{{ p.fase }}">{{ p.fase_emoji }} {{ p.fase_label }}</span></span>
+        </li>
+        {%- endfor %}
       </ol>
-      {% for p in plan %}{% if p.fase == "ontwikkeling" or p.fase == "test" or p.id == focus_id %}<div class="phase">
-        <div><span class="st st-{{ p.fase }}">{{ p.fase_emoji }} {{ p.fase_label }}</span>
-          <h3>{{ p.kop | escape }}</h3>
-          {% for al in p.alineas %}<p>{{ al | escape }}</p>
-          {% endfor %}</div>
-        <ul class="chips">{% for x in p.punten %}<li>{{ x | escape }}</li>{% endfor %}</ul>
-      </div>{% endif %}{% endfor %}
-      {% else %}<p class="leeg">{{ alg.planning_leeg | escape }}</p>{% endif %}
+      {%- for p in plan %}
+        {%- if p.fase == "ontwikkeling" or p.fase == "test" or p.id == focus_id %}
+      {% include fase.html p=p %}
+        {%- endif %}
+      {%- endfor %}
+      {%- else %}
+      <p class="leeg">{{ alg.planning_leeg | escape }}</p>
+      {%- endif %}
     </div>
   </section>
 
   <section class="sec" aria-labelledby="h-log">
     <div class="wrap">
-      <div class="sec-head"><div><span class="num">03</span><h2 id="h-log">{{ a.logboek_titel | escape }}</h2></div><p>{{ a.logboek_ondertitel | escape }}</p></div>
-      {% if log.size > 0 %}
-      <div class="log-grid">
-        {% for l in log limit:6 %}{% include log-kaart.html l=l geen_openbaar=alg.geen_openbaar meer_over=alg.meer_over versie=alg.versie gerealiseerd_op=alg.gerealiseerd_op bijgewerkt_op=alg.bijgewerkt_op %}
-        {% endfor %}
+      <div class="sec-head">
+        <div><span class="num">03</span><h2 id="h-log">{{ a.logboek_titel | escape }}</h2></div>
+        <p>{{ a.logboek_ondertitel | escape }}</p>
       </div>
-      {% if log.size > 6 %}<details class="alle"><summary>{{ alg.alle_verbeteringen | escape }}</summary>
+      {%- if log.size > 0 %}
+      <div class="log-grid">
+        {%- for l in log limit: 6 %}
+        {% include log-kaart.html l=l %}
+        {%- endfor %}
+      </div>
+      {%- if log.size > 6 %}
+      <details class="alle">
+        <summary>{{ alg.alle_verbeteringen | escape }}</summary>
         <div class="log-grid">
-          {% for l in log offset:6 %}{% include log-kaart.html l=l geen_openbaar=alg.geen_openbaar meer_over=alg.meer_over versie=alg.versie gerealiseerd_op=alg.gerealiseerd_op bijgewerkt_op=alg.bijgewerkt_op %}
-          {% endfor %}
-        </div></details>{% endif %}
-      {% else %}<p class="leeg">{{ alg.logboek_leeg | escape }}</p>{% endif %}
+          {%- for l in log offset: 6 %}
+          {% include log-kaart.html l=l %}
+          {%- endfor %}
+        </div>
+      </details>
+      {%- endif %}
+      {%- else %}
+      <p class="leeg">{{ alg.logboek_leeg | escape }}</p>
+      {%- endif %}
     </div>
   </section>
 
-  {% assign toekomst = 0 %}{% for p in plan %}{% unless p.fase == "ontwikkeling" or p.fase == "test" or p.fase == "gerealiseerd" or p.id == focus_id %}{% assign toekomst = toekomst | plus: 1 %}{% endunless %}{% endfor %}
-  {% if toekomst > 0 %}<section class="sec biz-sec" aria-labelledby="h-toekomst">
+  {%- if toekomst > 0 %}
+  <section class="sec biz-sec" aria-labelledby="h-toekomst">
     <div class="wrap">
-      <div class="sec-head"><div><span class="num">04</span><h2 id="h-toekomst">{{ a.toekomst_titel | escape }}</h2></div><p>{{ a.toekomst_ondertitel | escape }}</p></div>
-      {% for p in plan %}{% unless p.fase == "ontwikkeling" or p.fase == "test" or p.fase == "gerealiseerd" or p.id == focus_id %}<div class="phase">
-        <div><span class="st st-{{ p.fase }}">{{ p.fase_emoji }} {{ p.fase_label }}</span>
-          <h3>{{ p.kop | escape }}</h3>
-          {% for al in p.alineas %}<p>{{ al | escape }}</p>
-          {% endfor %}</div>
-        <ul class="chips">{% for x in p.punten %}<li>{{ x | escape }}</li>{% endfor %}</ul>
-      </div>{% endunless %}{% endfor %}
+      <div class="sec-head">
+        <div><span class="num">04</span><h2 id="h-toekomst">{{ a.toekomst_titel | escape }}</h2></div>
+        <p>{{ a.toekomst_ondertitel | escape }}</p>
+      </div>
+      {%- for p in plan %}
+        {%- unless p.fase == "ontwikkeling" or p.fase == "test" or p.fase == "gerealiseerd" or p.id == focus_id %}
+      {% include fase.html p=p %}
+        {%- endunless %}
+      {%- endfor %}
     </div>
-  </section>{% endif %}
+  </section>
+  {%- endif %}
 
   <section class="switch" aria-label="{{ alg.ook_bekijken | escape }}">
     <div class="wrap">
-      <div class="switch-tekst"><span class="switch-k">{{ alg.ook_bekijken | escape }}</span><p>{{ b.naam | escape }} <em>{{ b.slogan | escape }}</em></p></div>
+      <div class="switch-tekst">
+        <span class="switch-k">{{ alg.ook_bekijken | escape }}</span>
+        <p>{{ b.naam | escape }} <em>{{ b.slogan | escape }}</em></p>
+      </div>
       <div class="app-ctas">
-        <a class="pill pill-solid" href="/{{ b.pad }}/">{{ alg.ontdek | escape }} {{ b.naam | escape }} <span class="arr" aria-hidden="true">→</span></a>
+        <a class="pill pill-solid" href="/{{ b.pad }}/">
+          {{- alg.ontdek | escape }} {{ b.naam | escape }} <span class="arr" aria-hidden="true">→</span>
+        </a>
         <a class="pill pill-line" href="/"><span aria-hidden="true">←</span> {{ alg.terug_overzicht | escape }}</a>
       </div>
     </div>
@@ -143,7 +221,9 @@
 <footer>
   <div class="wrap">
     <p>{{ alg.voettekst_naam | escape }}</p>
-    {% if a.privacy_url %}<p><a href="{{ a.privacy_url }}">Privacyverklaring</a></p>{% endif %}
+    {%- if a.privacy_url %}
+    <p><a href="{{ a.privacy_url }}">Privacyverklaring</a></p>
+    {%- endif %}
     <p>{{ alg.voettekst_slogan | escape }}</p>
   </div>
 </footer>
