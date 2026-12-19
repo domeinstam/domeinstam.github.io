@@ -1108,3 +1108,18 @@ footer p {
     transition: none !important;
   }
 }
+
+/* Weekplanning */
+.sheet {
+  margin: 0;
+  align-self: center;
+}
+
+.sheet img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 9px;
+  border: 1px solid #D2E2DE;
+  box-shadow: 0 18px 40px -24px rgba(23, 49, 46, .45);
+}

@@ -26,7 +26,7 @@
 <link rel="icon" href="img/logo/icoon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/logo/icoon-180.png">
 <meta name="theme-color" content="#F4EFE5">
-<link rel="stylesheet" href="/css/site.css?v=1">
+<link rel="stylesheet" href="/css/site.css?v=2">
 </head>
 <body>
 <a class="skip" href="#apps">Naar de apps</a>
@@ -117,6 +117,23 @@
           </figure>
         </article>
       </div>
+
+      <article class="biz edu week reveal">
+        <div>
+          <ul class="tags">
+            <li class="tag">{{ t.weekplanning.label | escape }}</li>
+            <li class="tag status">{{ t.weekplanning.status | escape }}</li>
+          </ul>
+          <h3><a href="https://weekplanning.domeinstam.nl/">{{ t.weekplanning.naam | escape }}</a></h3>
+          <p class="slogan">{{ t.weekplanning.slogan | escape }}</p>
+          <p class="desc">{{ t.weekplanning.tekst | escape }}</p>
+          <span class="cta" aria-hidden="true">{{ t.weekplanning.knop | escape }} <span class="arr">→</span></span>
+        </div>
+        <figure class="sheet">
+          <img src="img/weekplanning.jpg" width="1404" height="993" loading="lazy" decoding="async"
+            alt="Voorbeeld van een weekblad uit Weekplanning: week 52 met de kerstdagen al ingevuld.">
+        </figure>
+      </article>
 
       <article class="biz sun reveal">
         <svg class="sun-art" viewBox="0 0 300 300" aria-hidden="true" focusable="false">
