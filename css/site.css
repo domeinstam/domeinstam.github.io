@@ -1109,7 +1109,40 @@ footer p {
   }
 }
 
-/* Weekplanning */
+/* Weekplanning: de kleur van de app zelf */
+.biz.week {
+  background: #0B5D63;
+  color: #F1F7F7;
+}
+
+.biz.week:hover {
+  box-shadow: 0 24px 50px -28px rgba(11, 93, 99, .6);
+}
+
+.biz.week .tag {
+  background: rgba(255, 255, 255, .14);
+  color: #F1F7F7;
+}
+
+.biz.week .tag.status {
+  background: #F1F7F7;
+  color: #0B5D63;
+}
+
+.biz.week .slogan {
+  color: #A9DADA;
+}
+
+.biz.week .desc {
+  color: #D7EAEA;
+}
+
+.biz.week .cta {
+  background: #F1F7F7;
+  color: #0B4247;
+  margin-left: 0;
+}
+
 .sheet {
   margin: 0;
   align-self: center;
@@ -1120,6 +1153,5 @@ footer p {
   width: 100%;
   height: auto;
   border-radius: 9px;
-  border: 1px solid #D2E2DE;
-  box-shadow: 0 18px 40px -24px rgba(23, 49, 46, .45);
+  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, .55);
 }
