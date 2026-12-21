@@ -126,7 +126,10 @@
           </ul>
           <h3><a href="https://weekplanning.domeinstam.nl/">{{ t.weekplanning.naam | escape }}</a></h3>
           <p class="slogan">{{ t.weekplanning.slogan | escape }}</p>
-          <p class="desc">{{ t.weekplanning.tekst | escape }}</p>
+          {% assign alineas = t.weekplanning.tekst | newline_to_br | split: "<br />" %}
+          {% for alinea in alineas %}{% assign a = alinea | strip %}{% if a != "" %}
+          <p class="desc">{{ a | escape }}</p>
+          {% endif %}{% endfor %}
           <span class="cta" aria-hidden="true">{{ t.weekplanning.knop | escape }} <span class="arr">→</span></span>
         </div>
         <figure class="sheet">
